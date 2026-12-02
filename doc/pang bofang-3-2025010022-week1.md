@@ -7,6 +7,7 @@ My GitHub adress is https://github.com/Jerry-pbf/week1-submit
 3. 学习Git与GitHub版本控制，将代码上传至远程仓库；学习Markdown基础语法，撰写本次实验报告。
 
 > 掌握Markdown语法：标题、粗体、代码块、图片插入、有序/无序列表。
+file:///home/jerry/week1_pang%20bofang_group3_2025010022.zip
 
 ## ②实现过程
 ### 2.1 Ubuntu系统部署（UTM虚拟机）
